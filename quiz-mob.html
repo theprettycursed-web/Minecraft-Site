@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz Mob & Creature — BlockQuiz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-cube"></span>
+        <span>BlockQuiz</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a class="active" href="quiz-mob.html">Mob</a>
+        <a href="quiz-crafting.html">Crafting</a>
+        <a href="quiz-redstone.html">Redstone</a>
+        <a href="quiz-dimensioni.html">Dimensioni</a>
+        <a href="quiz-lore.html">Sopravvivenza</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div id="quiz-app"></div>
+  </main>
+
+  <script src="quiz.js"></script>
+  <script>
+    initQuiz({
+      title: "Mob & Creature",
+      categoryLabel: "Quiz 1 • Creature",
+      questions: [
+        {
+          question: "Quale oggetto fa scappare via i Creeper?",
+          options: ["I Gatti", "I Lupi", "I Villager", "Gli Iron Golem"],
+          correctIndex: 0,
+          explanation: "I gatti (e gli ocelot) spaventano i Creeper tenendoli a distanza."
+        },
+        {
+          question: "Cosa succede se guardi direttamente negli occhi un Enderman?",
+          options: [
+            "Si teletrasporta via senza attaccare",
+            "Apre la bocca, si blocca e poi ti attacca",
+            "Fa cadere una Ender Pearl",
+            "Diventa pacifico per 30 secondi"
+          ],
+          correctIndex: 1,
+          explanation: "Guardarlo negli occhi lo fa infuriare: rimane fermo a fissarti e poi carica."
+        },
+        {
+          question: "Quale di questi Mob è neutrale (attacca solo se provocato)?",
+          options: ["Ghast", "Blaze", "Lupo", "Phantom"],
+          correctIndex: 2,
+          explanation: "Il lupo è neutrale finché non viene attaccato; Ghast, Blaze e Phantom sono ostili."
+        },
+        {
+          question: "Quale risorsa rilascia spesso un Iron Golem quando viene sconfitto?",
+          options: ["Lingotti di ferro e papaveri", "Pelle e carne marcia", "Polvere da sparo", "Ossa e frecce"],
+          correctIndex: 0,
+          explanation: "Gli Iron Golem lasciano lingotti di ferro e spesso anche papaveri."
+        }
+      ]
+    });
+  </script>
+</body>
+</html>

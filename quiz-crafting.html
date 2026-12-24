@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz Crafting & Risorse — BlockQuiz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-cube"></span>
+        <span>BlockQuiz</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="quiz-mob.html">Mob</a>
+        <a class="active" href="quiz-crafting.html">Crafting</a>
+        <a href="quiz-redstone.html">Redstone</a>
+        <a href="quiz-dimensioni.html">Dimensioni</a>
+        <a href="quiz-lore.html">Sopravvivenza</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div id="quiz-app"></div>
+  </main>
+
+  <script src="quiz.js"></script>
+  <script>
+    initQuiz({
+      title: "Crafting & Risorse",
+      categoryLabel: "Quiz 2 • Ricette & Minerali",
+      questions: [
+        {
+          question: "Di quale piccone hai bisogno almeno per estrarre il diamante e ottenerlo?",
+          options: ["Piccone di legno", "Piccone di pietra", "Piccone di ferro", "Piccone d'oro"],
+          correctIndex: 2,
+          explanation: "Serve almeno un piccone di ferro: con legno, pietra o oro il blocco si rompe senza droppare diamante."
+        },
+        {
+          question: "Quale blocco serve per craftare uno Scudo?",
+          options: ["6 assi di legno e 1 lingotto di ferro", "3 lingotti di ferro e 1 lana", "4 assi di legno e 2 bastoncini", "5 lingotti d'oro"],
+          correctIndex: 0,
+          explanation: "Lo scudo si ottiene con 6 assi di legno e 1 lingotto di ferro disposti a 'Y' sul banco da lavoro."
+        },
+        {
+          question: "A cosa serve principalmente l'Altoforno (Blast Furnace)?",
+          options: [
+            "Cuocere il cibo più velocemente",
+            "Fondere minerali e armature/armi metalliche al doppio della velocità",
+            "Creare pozioni",
+            "Riparare oggetti senza esperienza"
+          ],
+          correctIndex: 1,
+          explanation: "L'altoforno fonde minerali, grezzi e oggetti metallici due volte più velocemente di una fornace normale."
+        },
+        {
+          question: "Quale oggetto ti permette di craftare un letto?",
+          options: ["3 assi di legno e 3 blocchi di lana", "4 assi di legno e 2 piume", "3 lingotti di ferro e 3 lana", "6 assi di legno"],
+          correctIndex: 0,
+          explanation: "Un letto richiede 3 assi di legno in basso e 3 blocchi di lana dello stesso colore sopra."
+        }
+      ]
+    });
+  </script>
+</body>
+</html>

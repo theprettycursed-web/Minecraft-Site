@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz Curiosità & Sopravvivenza — BlockQuiz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-cube"></span>
+        <span>BlockQuiz</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="quiz-mob.html">Mob</a>
+        <a href="quiz-crafting.html">Crafting</a>
+        <a href="quiz-redstone.html">Redstone</a>
+        <a href="quiz-dimensioni.html">Dimensioni</a>
+        <a class="active" href="quiz-lore.html">Sopravvivenza</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div id="quiz-app"></div>
+  </main>
+
+  <script src="quiz.js"></script>
+  <script>
+    initQuiz({
+      title: "Curiosità & Sopravvivenza",
+      categoryLabel: "Quiz 5 • Survival",
+      questions: [
+        {
+          question: "Quale blocco annulla completamente il danno da caduta se ci atterri sopra?",
+          options: ["Blocco di paglia (Hay Bale)", "Blocco d'acqua", "Sabbia delle anime", "Vetro"],
+          correctIndex: 1,
+          explanation: "L'acqua azzera il danno da caduta (anche i blocchi di paglia lo riducono molto, ma non lo annullano del tutto)."
+        },
+        {
+          question: "Cosa fa bere una Pozione di Visione Notturna?",
+          options: [
+            "Rende invisibili ai Mob",
+            "Illumina al massimo gli ambienti bui e sott'acqua",
+            "Aumenta la velocità di corsa",
+            "Cura tutti i cuori all'istante"
+          ],
+          correctIndex: 1,
+          explanation: "La Visione Notturna permette di vedere chiaramente al buio e sotto l'acqua."
+        },
+        {
+          question: "Come si ottiene latte in Minecraft?",
+          options: [
+            "Usando un secchio vuoto su una mucca o mucca-fungo",
+            "Craftando zucchero e acqua",
+            "Rompendo un blocco di neve",
+            "Commerciando con i Villager"
+          ],
+          correctIndex: 0,
+          explanation: "Basta cliccare con un secchio vuoto su una mucca (o Mooshroom) per raccogliere il latte."
+        },
+        {
+          question: "Quale incantesimo permette di raccogliere un blocco intatto (come il minerale di carbone o il vetro)?",
+          options: ["Saccheggio (Looting)", "Tocco di velluto (Silk Touch)", "Indistruttibilità (Unbreaking)", "Affilatezza (Sharpness)"],
+          correctIndex: 1,
+          explanation: "Tocco di velluto fa droppare il blocco stesso invece della sua risorsa o frammento."
+        }
+      ]
+    });
+  </script>
+</body>
+</html>

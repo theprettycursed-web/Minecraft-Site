@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz Dimensioni & Strutture — BlockQuiz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-cube"></span>
+        <span>BlockQuiz</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="quiz-mob.html">Mob</a>
+        <a href="quiz-crafting.html">Crafting</a>
+        <a href="quiz-redstone.html">Redstone</a>
+        <a class="active" href="quiz-dimensioni.html">Dimensioni</a>
+        <a href="quiz-lore.html">Sopravvivenza</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div id="quiz-app"></div>
+  </main>
+
+  <script src="quiz.js"></script>
+  <script>
+    initQuiz({
+      title: "Dimensioni & Strutture",
+      categoryLabel: "Quiz 4 • Esplorazione",
+      questions: [
+        {
+          question: "Cosa succede se provi a dormire in un letto nel Nether o nell'End?",
+          options: [
+            "Imposta il punto di spawn normalmente",
+            "Il letto esplode violentemente",
+            "Ti fa avanzare il tempo di 10 minuti",
+            "Non succede nulla"
+          ],
+          correctIndex: 1,
+          explanation: "In entrambe le dimensioni il letto non funziona per dormire ed esplode."
+        },
+        {
+          question: "Quale oggetto ti guida verso la Stronghold (roccaforte) che contiene il portale dell'End?",
+          options: ["Occhio di Ender", "Bussola", "Orologio", "Stella del Nether"],
+          correctIndex: 0,
+          explanation: "Lanciando un Occhio di Ender, questo vola nella direzione della roccaforte più vicina."
+        },
+        {
+          question: "In quale struttura puoi trovare i Piglin Brute e casse con bottini preziosi nel Nether?",
+          options: ["Fortezza del Nether", "Bastione in rovina", "Tempio della giungla", "Monumenti oceanici"],
+          correctIndex: 1,
+          explanation: "I Piglin Brute sorvegliano i Bastioni in rovina del Nether e sono sempre ostili."
+        },
+        {
+          question: "Quale boss devi sconfiggere per aprire il portale di ritorno principale nell'End?",
+          options: ["Wither", "Ender Dragon", "Elder Guardian", "Warden"],
+          correctIndex: 1,
+          explanation: "Sconfiggendo l'Ender Dragon si attiva il portale di uscita con i crediti di fine gioco."
+        }
+      ]
+    });
+  </script>
+</body>
+</html>

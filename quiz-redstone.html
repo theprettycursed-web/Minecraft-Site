@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz Redstone & Meccaniche — BlockQuiz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-cube"></span>
+        <span>BlockQuiz</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="quiz-mob.html">Mob</a>
+        <a href="quiz-crafting.html">Crafting</a>
+        <a class="active" href="quiz-redstone.html">Redstone</a>
+        <a href="quiz-dimensioni.html">Dimensioni</a>
+        <a href="quiz-lore.html">Sopravvivenza</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div id="quiz-app"></div>
+  </main>
+
+  <script src="quiz.js"></script>
+  <script>
+    initQuiz({
+      title: "Redstone & Meccaniche",
+      categoryLabel: "Quiz 3 • Ingegneria",
+      questions: [
+        {
+          question: "Qual è la potenza massima di un segnale di Redstone non potenziato?",
+          options: ["8", "10", "15", "32"],
+          correctIndex: 2,
+          explanation: "Un segnale di redstone parte da potenza 15 e diminuisce di 1 a ogni blocco percorso."
+        },
+        {
+          question: "Quale componente può spingere anche altri blocchi quando è attivato?",
+          options: ["Tramoggia (Hopper)", "Pistone", "Dispenser", "Piastra a pressione"],
+          correctIndex: 1,
+          explanation: "I pistoni (normali e appiccicosi) spingono i blocchi adiacenti quando ricevono un segnale."
+        },
+        {
+          question: "A cosa serve un Repeater di Redstone?",
+          options: [
+            "Rigenera il segnale, introduce ritardi e funziona come diodo unidirezionale",
+            "Trasforma l'energia in luce",
+            "Raccoglie oggetti caduti a terra",
+            "Teletrasporta i segnali a distanza infinita"
+          ],
+          correctIndex: 0,
+          explanation: "Il repeater rinnova il segnale a 15, permette di impostare un ritardo e blocca il ritorno."
+        },
+        {
+          question: "Quale differenza c'è tra Dispenser e Dropper?",
+          options: [
+            "Nessuna, sono identici",
+            "Il Dispenser usa/spara oggetti (come frecce o secchi), il Dropper li espelle sempre come item",
+            "Il Dropper funziona solo sott'acqua",
+            "Il Dispenser non usa la Redstone"
+          ],
+          correctIndex: 1,
+          explanation: "Il Dispenser attiva azioni (es. scoccare frecce o piazzare acqua), mentre il Dropper espelle solo l'oggetto."
+        }
+      ]
+    });
+  </script>
+</body>
+</html>
